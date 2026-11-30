@@ -1,1 +1,1 @@
-Lista_de_nomes = ["Alice","Bob","Charlie","Diana","Eve","Frank","Grace","Heidi","Ivan","Judy"]
+Lista_de_nomes = ["Alice","Bob","Charlie","Diana","Eve","Frank","Grace","Heidi","Ivan","Judy","Anne"]
