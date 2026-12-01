@@ -6,3 +6,6 @@ Aprendi sobre **git** e **github** _supostamente do 0 ao profissional._
 ## Escrita em HTML
 
 aprendi um pouco sobre escrita no HTML tambem, **SURPREENDENTE** *INCRIVEL*
+
+### Rede Social:
+[Linkedin](www.linkedin.com/in/thalison-de-jesus-silva-29aa1b2a7)
