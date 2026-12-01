@@ -33,3 +33,10 @@ aprendi um pouco sobre escrita no HTML tambem, **SURPREENDENTE** *INCRIVEL*
     else
         print("love u, please be happy")
 ***
+
+propriedade | dono | garagem
+--------|----------| --------
+casa 1 | joao | sim
+casa 2 | maria | nao
+casa 3 | mario |nao
+casa 4 | ana | sim
