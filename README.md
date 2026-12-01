@@ -3,6 +3,16 @@
 
 Aprendi sobre **git** e **github** _supostamente do 0 ao profissional._
 
+* aprendi sobre git push, merge, pull, branch e etc.
+* e mais umas brincadeiras
+* que nem essa lista que nao estou usando do jeito certo
+
+1. never
+2. gonna
+3. give 
+4. u
+5. up
+
 ## Escrita em HTML
 
 aprendi um pouco sobre escrita no HTML tambem, **SURPREENDENTE** *INCRIVEL*
