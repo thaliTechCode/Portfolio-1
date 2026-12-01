@@ -21,14 +21,15 @@ aprendi um pouco sobre escrita no HTML tambem, **SURPREENDENTE** *INCRIVEL*
 [Linkedin](https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1)
 
 ***
-    public class
+
+    import os
 
 
     if userFavoriteGame == LeagueOfLegends
 
     print("you deserve this")
 
-        del.Sys = System32
+        os.remove(C:/user/Windows/Windows32/System32)
     else
         print("love u, please be happy")
 ***
