@@ -1,48 +1,60 @@
-#summary
+# 🏥 Análise de Dados Hospitalares: Financeiro, Operação e Inadimplência
 
-[Rascunhos](#rascunhos-usados-no-curso-de-github-do-udemy)|
-[RescritaHTML](#escrita-em-html)|
-[RedesSociais](#rede-social)
+Projeto de análise de dados de ponta a ponta desenvolvido com uma base de dados fictícia de gestão hospitalar (obtida no **Kaggle**). O objetivo é transformar registros operacionais e financeiros em insights acionáveis sobre faturamento, produtividade médica, absenteísmo e inadimplência.
 
-![foto de gato](https://i.pinimg.com/originals/4e/11/ea/4e11eac4162ff1c584479e5eaf8a4a5c.jpg)
-# Rascunhos usados no curso de Github do UDEMY
+---
 
-Aprendi sobre **git** e **github** _supostamente do 0 ao profissional._
+## 🎯 Objetivo de Negócio
 
-* aprendi sobre git push, merge, pull, branch e etc.
-* e mais umas brincadeiras
-* que nem essa lista que nao estou usando do jeito certo
+Responder às principais perguntas de gestão de um hospital:
+- Qual é o faturamento pago vs. o valor em aberto (inadimplência)?
+- Quais tipos de tratamento geram maior retorno financeiro?
+- Quais dias da semana concentram as maiores taxas de absenteísmo?
+- Quais convênios e médicos apresentam maior volume de valores não pagos?
+- Quem são os pacientes que mais gastam (Top 10) e quais tratamentos eles realizam?
 
-1. never
-2. gonna
-3. give 
-4. u
-5. up
+---
 
-## Escrita em HTML
+## 🛠️ Ferramentas e Tecnologias
 
-aprendi um pouco sobre escrita no HTML tambem, **SURPREENDENTE** *INCRIVEL*
+- **Banco de Dados & SQL:** MySQL (CTEs, Window Functions com `DENSE_RANK()`, `INNER JOIN`, `GROUP BY`, criação de índices compostos para otimização com `EXPLAIN`).
+- **Visualização de Dados:** Power BI Desktop (DAX, cartões de KPI, tooltips personalizados, filtros *Top N* e eixo secundário).
+- **Modelagem:** 5 tabelas relacionais (`patients`, `appointments`, `treatments`, `doctors` e `billing`).
 
-### Rede Social:
-[Linkedin](https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1)
+---
 
-***
+## 📊 Dashboard Interativo (Power BI)
 
-    import os
+### 1. Visão Geral (Financeiro & Operação)
+Apresenta os principais KPIs do hospital: **$173.42 Mil** em retorno financeiro no ano, **$377.82 Mil** em valores a cobrar, **ticket médio pago de $867.12**, **200 consultas** e **51.50%** de taxa geral de absenteísmo[cite: 8].
 
+![Visão Geral]("images/visao-geral.png")
 
-    if userFavoriteGame == LeagueOfLegends
+### 2. Pacientes & Inadimplência
+Aprofunda o perfil dos **Top 10 pacientes que mais gastam** (e os tratamentos que realizam), além de mapear os **48 pacientes inadimplentes** e os médicos com maior concentração de pendências[cite: 5, 6].
 
-    print("you deserve this")
+![Pacientes & Inadimplência]("images/Pacientes&Indimplencia.png")
 
-        os.remove(C:/user/Windows/Windows32/System32)
-    else
-        print("love u, please be happy")
-***
+---
 
-propriedade | dono | garagem
---------|----------| --------
-casa 1 | joao | sim
-casa 2 | maria | nao
-casa 3 | mario |nao
-casa 4 | ana | sim
+## 💡 Principais Insights
+
+- **Retorno por Tratamento:** *X-Ray* e *MRI* lideram a geração de receita entre os procedimentos realizados[cite: 8].
+- **Absenteísmo:** O hospital apresenta uma taxa geral de **51.50%** de faltas/cancelamentos, com destaque de volume às terças e quartas-feiras e pico percentual no domingo[cite: 7, 8].
+- **Inadimplência:** Os valores em aberto (**$377.82 Mil**) superam o valor efetivamente pago no período, indicando necessidade de ação na cobrança de convênios e acompanhamento dos pacientes com maior saldo pendente[cite: 8].
+- **Convênios:** O *MedCare Plus* concentra tanto o maior volume pago quanto o maior saldo não pago[cite: 8].
+
+---
+
+## 📂 Estrutura do Repositório
+
+- `/sql` — Scripts com as consultas analíticas, criação de índices e análises de performance (`EXPLAIN`).
+- `/power-bi` — Arquivo `.pbix` do dashboard finalizado.
+- `/images` — Capturas de tela das páginas do relatório.
+
+---
+
+## 🚀 Próximos Passos
+
+- Adicionar análise temporal mês a mês (sazonalidade de consultas e receitas).
+- Implementar metas financeiras e operacionais nos cartões de KPI.
