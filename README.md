@@ -37,7 +37,7 @@ Aprofunda o perfil dos **Top 10 pacientes que mais gastam** (e os tratamentos qu
 
 ---
 
-## 💡 Principais Insights
+## 👀 Principais Insights
 
 - **Retorno por Tratamento:** *X-Ray* e *MRI* lideram a geração de receita entre os procedimentos realizados .
 - **Absenteísmo:** O hospital apresenta uma taxa geral de **51.50%** de faltas/cancelamentos, com destaque de volume às terças e quartas-feiras e pico percentual no domingo.
