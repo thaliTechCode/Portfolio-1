@@ -28,7 +28,7 @@ Responder às principais perguntas de gestão de um hospital:
 ### 1. Visão Geral (Financeiro & Operação)
 Apresenta os principais KPIs do hospital: **$173.42 Mil** em retorno financeiro no ano, **$377.82 Mil** em valores a cobrar, **ticket médio pago de $867.12**, **200 consultas** e **51.50%** de taxa geral de absenteísmo[cite: 8].
 
-![Visão Geral]("images/VisaoGeral.png")
+![Visão Geral]("images/VisãoGeral.png")
 
 ### 2. Pacientes & Inadimplência
 Aprofunda o perfil dos **Top 10 pacientes que mais gastam** (e os tratamentos que realizam), além de mapear os **48 pacientes inadimplentes** e os médicos com maior concentração de pendências[cite: 5, 6].
